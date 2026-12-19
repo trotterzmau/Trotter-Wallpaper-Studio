@@ -57,7 +57,7 @@ Search Wallhaven from inside the application:
 
 ### Main Interface
 
-![Trotter Wallpaper Studio - Main Interface](screenshots/main-interface.webp)
+![Trotter Wallpaper Studio - Main Interface](screenshots/main-interface.png)
 
 ## Installation
 
