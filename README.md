@@ -55,13 +55,9 @@ Search Wallhaven from inside the application:
 
 ## Screenshots
 
-Screenshots are not included in this repository yet. Add real captures from the application to `screenshots/` and uncomment or update the examples below.
+### Main Interface
 
-<!--
-![Main window](screenshots/main-interface.png)
-![Independent mode](screenshots/independent-mode.png)
-![Wallpaper search](screenshots/wallpaper-search.png)
--->
+![Trotter Wallpaper Studio - Main Interface](screenshots/main-interface.webp)
 
 ## Installation
 
