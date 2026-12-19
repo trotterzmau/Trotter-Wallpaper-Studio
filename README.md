@@ -59,6 +59,10 @@ Search Wallhaven from inside the application:
 
 ![Trotter Wallpaper Studio - Main Interface](screenshots/main-interface.png)
 
+### Auto Suggest Wallpaper
+
+![Trotter Wallpaper Studio - Auto Suggest Wallpaper](screenshots/wallpaper-search.png)
+
 ## Installation
 
 ### Requirements
